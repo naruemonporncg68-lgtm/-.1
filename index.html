@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>เกมอ่านออกเสียงภาษาไทย</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-layer">
+            <h1>เกมอ่านออกเสียงภาษาไทย</h1>
+            <input type="file" id="fileInput" accept=".txt">
+            <button id="startBtn" disabled>เริ่มเล่นใหม่</button>
+            <div id="score-board">คะแนน: <span id="score">0</span></div>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+        <div id="status-msg">โหลดไฟล์ .txt เพื่อเริ่มเกม</div>
+
+        <div id="resultModal" class="modal">
+            <div class="modal-content">
+                <h2>ยินดีด้วย! จบเกมแล้ว</h2>
+                <p>คะแนนที่คุณทำได้</p>
+                <div id="finalScoreDisplay">0</div>
+                <button id="closeModalBtn">ตกลง</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
